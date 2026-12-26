@@ -1,9 +1,9 @@
 {
-  "version": "1.2.183",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.183/MSA_v1.2.183_test.zip",
-  "sha256": "1f4f0977f309f266631cb7bb0c12e5bc932176335f81a2fe6914b1ecf4802001",
-  "notes": "測試用",
+  "version": "1.2.182",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.182/MSA_._v1.2.182_.zip",
+  "sha256": "998eacead3fbbe9000a7b0b2484b3fa2d6da566bb50a93e011ac402da84b4e3b",
+  "notes": "主控器啟動時檢查新版本",
   "keyId": "k1",
-  "publishedAt": "2026-12-26T04:44:39Z",
-  "sig": "5d5eeed78344bc145b70e02c7a20af5159cdc3bbf0d0c9fc2cf314e7f7fdc7b1533f551f3d84960053a7cfcbc2abde4108125700f2ad86b7b812360bfa85200b"
+  "publishedAt": "2026-12-26T04:42:56Z",
+  "sig": "4b451dc3a6ebc350d7f573150bb2028a2a3ab18d08089c9bcb67b06246c34903d68f2a38e10d4ae65852d22e8e6192f5ef5b79cf84f57e7c3f3dc5eceb3b2205"
 }
