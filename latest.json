@@ -1,9 +1,9 @@
 {
-  "version": "1.2.184",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.184/MSA_controller_v1.2.184_overlay.zip",
-  "sha256": "a263e70a71a1c13bb087d883162939a34e7c6f40d223f1f4d79e860a514de3c4",
-  "notes": "v1.2.184 更新：\n1. 幫會王打到時間完全用完：中途跳出傷害排行結算視窗且還有剩餘時間時，會自動「回去打」，直到剩餘時間歸零才按「好」並回到原掛機圖開自動戰鬥。\n2. 修正自動解隊（含 v1.2.183）：魔物之塔與一鍵掃蕩改為先查剩餘次數、沒次數不退隊；四人副本先查次數並扣除保留次數；剛重連讀不到隊伍名單時不誤退隊。",
+  "version": "1.2.185",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.185/MSA_controller_v1.2.185_overlay.zip",
+  "sha256": "12a3eb577b83a4c8c37d0ea289407004976cd7af809420841c4bea205b8eedd1",
+  "notes": "v1.2.185 更新：\n1. 每週自動熔鑄星痕結晶（自動回城工坊、完成回原圖並恢復自動戰鬥）。\n2. 星痕掉落紀錄頁與手機總覽統計（傳說／獨特件數顯示）。\n3. 掛待機圖時自動更新（每3小時＋凌晨5點自動檢查）與手動更新。\n4. 頁面捲動修正（王裝分解／星痕熔鑄頁、星痕掉落紀錄頁、設定頁）。",
   "keyId": "k1",
-  "publishedAt": "2026-12-27T02:24:12Z",
-  "sig": "fdc2a33e92c51bbd739678bb491bb0162b9c1323be0840364414acb9c3ab2e9f0522bf47ad1681ba517f6196524848913b65334887fcf10348e3b41df44ba003"
+  "publishedAt": "2026-12-27T14:05:21Z",
+  "sig": "dcc5acea7f0051e0712046d27b63b7c8631c9a7dbd789c52961b831431a836ac131d83af2f87ad8fb17704a55863c9bac7d7406d28fa5a449ca040f1e1970c08"
 }
