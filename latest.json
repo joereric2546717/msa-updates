@@ -1,9 +1,9 @@
 {
-  "version": "1.2.182",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.182/MSA_._v1.2.182_.zip",
-  "sha256": "998eacead3fbbe9000a7b0b2484b3fa2d6da566bb50a93e011ac402da84b4e3b",
-  "notes": "主控器啟動時檢查新版本",
+  "version": "1.2.184",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.184/MSA_controller_v1.2.184_overlay.zip",
+  "sha256": "a263e70a71a1c13bb087d883162939a34e7c6f40d223f1f4d79e860a514de3c4",
+  "notes": "v1.2.184 更新：\n1. 幫會王打到時間完全用完：中途跳出傷害排行結算視窗且還有剩餘時間時，會自動「回去打」，直到剩餘時間歸零才按「好」並回到原掛機圖開自動戰鬥。\n2. 修正自動解隊（含 v1.2.183）：魔物之塔與一鍵掃蕩改為先查剩餘次數、沒次數不退隊；四人副本先查次數並扣除保留次數；剛重連讀不到隊伍名單時不誤退隊。",
   "keyId": "k1",
-  "publishedAt": "2026-12-26T04:42:56Z",
-  "sig": "4b451dc3a6ebc350d7f573150bb2028a2a3ab18d08089c9bcb67b06246c34903d68f2a38e10d4ae65852d22e8e6192f5ef5b79cf84f57e7c3f3dc5eceb3b2205"
+  "publishedAt": "2026-12-27T02:24:12Z",
+  "sig": "fdc2a33e92c51bbd739678bb491bb0162b9c1323be0840364414acb9c3ab2e9f0522bf47ad1681ba517f6196524848913b65334887fcf10348e3b41df44ba003"
 }
