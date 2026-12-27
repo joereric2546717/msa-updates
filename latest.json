@@ -1,9 +1,9 @@
 {
-  "version": "1.2.185",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.185/MSA_controller_v1.2.185_overlay.zip",
-  "sha256": "12a3eb577b83a4c8c37d0ea289407004976cd7af809420841c4bea205b8eedd1",
-  "notes": "v1.2.185 更新：\n1. 每週自動熔鑄星痕結晶（自動回城工坊、完成回原圖並恢復自動戰鬥）。\n2. 星痕掉落紀錄頁與手機總覽統計（傳說／獨特件數顯示）。\n3. 掛待機圖時自動更新（每3小時＋凌晨5點自動檢查）與手動更新。\n4. 頁面捲動修正（王裝分解／星痕熔鑄頁、星痕掉落紀錄頁、設定頁）。",
+  "version": "1.2.186",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.186/MSA_controller_v1.2.186_overlay.zip",
+  "sha256": "f22d14221b74d9cf18bd567e958b7ee1a31d9f59f41dd4f07e15afe94700c86a",
+  "notes": "v1.2.186 更新：\n1. 回城購買（自動購買清單）新增「引怪香」（800,000 憶銀，全 10 城皆有販售；嚴格遵守每帳每日限購 2 支，達上限當日不重試）。\n2. 自動流程頁新增獨立「引怪香（自動使用）」區塊（預設關閉、未開啟完全不跑）：僅於狩獵地圖自動戰鬥時點燃，同隊同圖一次只點 1 支、15 分鐘後才續點，並遵守每帳每日 30 分鐘受益上限。\n3. 附開頁才計算的即時狀態表（點燃剩餘時間、今日受益、背包存量），不影響掛機效能與既有增幅卡模式。",
   "keyId": "k1",
-  "publishedAt": "2026-12-27T14:05:21Z",
-  "sig": "dcc5acea7f0051e0712046d27b63b7c8631c9a7dbd789c52961b831431a836ac131d83af2f87ad8fb17704a55863c9bac7d7406d28fa5a449ca040f1e1970c08"
+  "publishedAt": "2026-12-27T15:49:48Z",
+  "sig": "1508bf426acf5f292eb7de099f35eea3613792c053bbc9ab6c15e79a5fb5d94134123265ce8ce429488f756309e25c04d3178668173f1bb06377bdf0c56c2f06"
 }
