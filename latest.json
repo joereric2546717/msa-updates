@@ -1,9 +1,9 @@
 {
-  "version": "1.2.186",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.186/MSA_controller_v1.2.186_overlay.zip",
-  "sha256": "f22d14221b74d9cf18bd567e958b7ee1a31d9f59f41dd4f07e15afe94700c86a",
-  "notes": "v1.2.186 更新：\n1. 回城購買（自動購買清單）新增「引怪香」（800,000 憶銀，全 10 城皆有販售；嚴格遵守每帳每日限購 2 支，達上限當日不重試）。\n2. 自動流程頁新增獨立「引怪香（自動使用）」區塊（預設關閉、未開啟完全不跑）：僅於狩獵地圖自動戰鬥時點燃，同隊同圖一次只點 1 支、15 分鐘後才續點，並遵守每帳每日 30 分鐘受益上限。\n3. 附開頁才計算的即時狀態表（點燃剩餘時間、今日受益、背包存量），不影響掛機效能與既有增幅卡模式。",
+  "version": "1.2.187",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.187/MSA_controller_v1.2.187_overlay.zip",
+  "sha256": "126d2d44eba9f635c8d0ee79b1fb026095bdda67f2bf753d09df2982e78c9be0",
+  "notes": "MSA 主控器 v1.2.187 更新說明：\n1. 修復「新手七日開荒慶典」自動領取（改直接呼叫遊戲 API newbieFestView／newbieFestClaimDay／newbieFestClaimMilestone）。\n2. 支援 00:00 新版「今天的獎勵」彈窗：優先以遊戲函式領取（loginClaim／monthlyClaim／huntExpClaim／huntCycle／huntClaim），領完自動關閉彈窗、絕不勾選「今日不再自動提醒」，函式不可用時退回點畫面備援。\n3. 記憶增幅卡等級上限防呆提醒自動略過：保留既有 Base／Job 判斷（Job 沒滿才用、Job 滿了取消），送出時不跳確認框中斷。\n4. 自動流程頁待機地圖下方新增「使用記憶增幅卡」「使用尋寶感應卡」開關（預設打勾，含手機版設定同步）：打勾自動恢復暫停並照原規則用卡，不打勾保持暫停且不用新卡（遊戲 boostPause 函式）。\n5. 個人塔設定新增「打個人塔時換稱號」（預設關，九窗共用）：支援指定稱號或自動挑頭目增傷最高者，以遊戲函式 titleFx／title 切換，結束／中斷／出錯／重開自動換回原稱號。",
   "keyId": "k1",
-  "publishedAt": "2026-12-27T15:49:48Z",
-  "sig": "1508bf426acf5f292eb7de099f35eea3613792c053bbc9ab6c15e79a5fb5d94134123265ce8ce429488f756309e25c04d3178668173f1bb06377bdf0c56c2f06"
+  "publishedAt": "2026-12-27T17:20:24Z",
+  "sig": "a34520b540ccb5e99d6d1c49d426254d765c3d0e9612df84fad64a11694e1f038508c494afa27f091df08f39762b7c58edb5e6095b91fa37c358d29564db4f0a"
 }
