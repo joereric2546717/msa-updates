@@ -1,9 +1,9 @@
 {
-  "version": "1.2.192",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.192/MSA_controller_v1.2.192_overlay.zip",
-  "sha256": "d5ac9ed1058c954aa95d81556729d6a723a66367cdff2c7099254713d7eb4534",
-  "notes": "MSA 主控器 v1.2.192 更新說明：\n修正跨日後個人塔重跑時，已掃完的格子沒回隊，造成多出一隊、有人落單；塔打完會逐格確認大家都回到回歸方案的隊上。",
+  "version": "1.2.193",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.193/MSA_controller_v1.2.193_overlay.zip",
+  "sha256": "fb839de5e707acd06e8dd6755a1fb0de45e38a83e1ad3f6088381a77309becf8",
+  "notes": "同 v1.2.192 的塔後歸隊修正，並修正 v1.2.192 主控台畫面載入不完整",
   "keyId": "k1",
-  "publishedAt": "2026-12-28T19:48:07Z",
-  "sig": "51204069ea6ae2ff98814315bea16f68e84c49a98fc0a47e3e73bc4cdc77a26806db82a6c6a97ec8f17807f45182eacad3cc3328c8cb4e625b696909064b6709"
+  "publishedAt": "2026-12-28T20:03:57Z",
+  "sig": "0a76c9fe4cad3cc821abe843b77cae118a664f0bc0d27cdd05c3f03520707a603879c2a384bb28deb76c3854de8c5983c444153eb200a5658a40c2004d02c704"
 }
