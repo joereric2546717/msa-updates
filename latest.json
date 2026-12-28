@@ -1,9 +1,9 @@
 {
-  "version": "1.2.189",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.189/MSA_controller_v1.2.189_overlay.zip",
-  "sha256": "a73b106115a4413cb27536c6692e50d34bd4394e58b3e9005ab2ddf6e677dddb",
-  "notes": "MSA 主控器 v1.2.189 更新說明：\n1. 一鍵套用掛機圖／飛雷神待機圖到全部視窗。\n2. 待機圖自訂克制卷軸（自選屬性與視窗）。\n3. 修好自動更新失敗（_files.json）。\n4. 修好引怪香開關同步錯誤。\n5. 手機設定頁版面修正。",
+  "version": "1.2.190",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.190/MSA_controller_v1.2.190_overlay.zip",
+  "sha256": "29e90b213fb41d600aef61ce0d5be56e7fb5d706efb5945be53f9fd531c76081",
+  "notes": "MSA 主控器 v1.2.190 更新說明：\n1. 新增用不同資料夾多開（複製整個主控器資料夾就能開第 2 個，最多 9 個，設定/紀錄/視窗/埠各自分開，第 1 份維持原樣）。",
   "keyId": "k1",
-  "publishedAt": "2026-12-27T18:07:08Z",
-  "sig": "c869d723d4f61f66410cdf44c468ffb555bf0e92ad0a6ea2e89a545e77164010d4513bef24c9d3357bd8119e6c3d7de0af86d57f28a3bb1d2982078138235601"
+  "publishedAt": "2026-12-28T11:09:52Z",
+  "sig": "68d11c9dfa2a34a51812965025f5add40ea884421a3fcc5d098cad9e8fcada9afa77c81091acde14f9b7e80cd28b95d0f9e0ef9763d12ccd494e303cc141ce06"
 }
