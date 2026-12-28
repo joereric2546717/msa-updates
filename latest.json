@@ -1,9 +1,9 @@
 {
-  "version": "1.2.191",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.191/MSA_controller_v1.2.191_overlay.zip",
-  "sha256": "578926766827a683b1801a575f264040e32d203c14c93e2adc29b1d2da394ef5",
-  "notes": "MSA 主控器 v1.2.191 更新說明：\n1. 修正「掛機紀錄匯出」讀不到日期（顯示 unknown）。\n2. 一起修好從 v1.2.186 起不能用的按鈕：技能欄套用、恢復自動購買、套用／檢查造型、清除登入、遠端配對相關按鈕、開啟資料夾。",
+  "version": "1.2.192",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.192/MSA_controller_v1.2.192_overlay.zip",
+  "sha256": "d5ac9ed1058c954aa95d81556729d6a723a66367cdff2c7099254713d7eb4534",
+  "notes": "MSA 主控器 v1.2.192 更新說明：\n修正跨日後個人塔重跑時，已掃完的格子沒回隊，造成多出一隊、有人落單；塔打完會逐格確認大家都回到回歸方案的隊上。",
   "keyId": "k1",
-  "publishedAt": "2026-12-28T19:13:38Z",
-  "sig": "dfdb1a63491c7742db092ea9a79cfed56ea023387494fe9e5cf9f22860e389527c5783a089815273fb167f8c216e0b48d7625a6a301166c08dd7ce840237e103"
+  "publishedAt": "2026-12-28T19:48:07Z",
+  "sig": "51204069ea6ae2ff98814315bea16f68e84c49a98fc0a47e3e73bc4cdc77a26806db82a6c6a97ec8f17807f45182eacad3cc3328c8cb4e625b696909064b6709"
 }
