@@ -1,9 +1,9 @@
 {
-  "version": "1.2.190",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.190/MSA_controller_v1.2.190_overlay.zip",
-  "sha256": "29e90b213fb41d600aef61ce0d5be56e7fb5d706efb5945be53f9fd531c76081",
-  "notes": "MSA 主控器 v1.2.190 更新說明：\n1. 新增用不同資料夾多開（複製整個主控器資料夾就能開第 2 個，最多 9 個，設定/紀錄/視窗/埠各自分開，第 1 份維持原樣）。",
+  "version": "1.2.191",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.191/MSA_controller_v1.2.191_overlay.zip",
+  "sha256": "578926766827a683b1801a575f264040e32d203c14c93e2adc29b1d2da394ef5",
+  "notes": "MSA 主控器 v1.2.191 更新說明：\n1. 修正「掛機紀錄匯出」讀不到日期（顯示 unknown）。\n2. 一起修好從 v1.2.186 起不能用的按鈕：技能欄套用、恢復自動購買、套用／檢查造型、清除登入、遠端配對相關按鈕、開啟資料夾。",
   "keyId": "k1",
-  "publishedAt": "2026-12-28T11:09:52Z",
-  "sig": "68d11c9dfa2a34a51812965025f5add40ea884421a3fcc5d098cad9e8fcada9afa77c81091acde14f9b7e80cd28b95d0f9e0ef9763d12ccd494e303cc141ce06"
+  "publishedAt": "2026-12-28T19:13:38Z",
+  "sig": "dfdb1a63491c7742db092ea9a79cfed56ea023387494fe9e5cf9f22860e389527c5783a089815273fb167f8c216e0b48d7625a6a301166c08dd7ce840237e103"
 }
