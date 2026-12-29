@@ -1,9 +1,9 @@
 {
-  "version": "1.2.193",
-  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.193/MSA_controller_v1.2.193_overlay.zip",
-  "sha256": "fb839de5e707acd06e8dd6755a1fb0de45e38a83e1ad3f6088381a77309becf8",
-  "notes": "同 v1.2.192 的塔後歸隊修正，並修正 v1.2.192 主控台畫面載入不完整",
+  "version": "1.2.194",
+  "url": "https://github.com/joereric2546717/msa-updates/releases/download/v1.2.194/MSA_controller_v1.2.194_overlay.zip",
+  "sha256": "e313a640fdde6e9f5fd05e34f35d6f06a180cf857b1cfbf6f073ee460224bbb8",
+  "notes": "1. 遊戲更新後的自動重新整理，會先等那一窗的離線結算跑完再做（最多等 5 分鐘）。\n2. 離線結算中不會去叫醒連線，減少斷線後重新排隊。",
   "keyId": "k1",
-  "publishedAt": "2026-12-28T20:03:57Z",
-  "sig": "0a76c9fe4cad3cc821abe843b77cae118a664f0bc0d27cdd05c3f03520707a603879c2a384bb28deb76c3854de8c5983c444153eb200a5658a40c2004d02c704"
+  "publishedAt": "2026-12-29T15:27:37Z",
+  "sig": "db1d9985e6cbd85aef42309185132e705ad69bfd947bc42e59c4a957ada1adf5c09a7513f640d0467501b9255c93670c31c45a1463bebdbb5bace2ae6021320a"
 }
